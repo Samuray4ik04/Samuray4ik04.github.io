@@ -39,6 +39,6 @@
     void quote.offsetWidth;
     quote.classList.add("quote-enter");
     document.getElementById("counter").textContent =
-      `${String(index + 1).padStart(2, "0")} / ${String(lines.length).padStart(2, "0")}`;
+      `${index + 1} / ${lines.length}`;
   });
 })();
